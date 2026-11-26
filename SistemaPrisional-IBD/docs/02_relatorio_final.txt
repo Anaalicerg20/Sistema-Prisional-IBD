@@ -1,2 +1,4 @@
+Sera alterado para pdf 
+
 Consulta 1A: Exec 1: [ ]s | Exec 2: [ ]s | Exec 3: [ ]s | Exec 4: [ ]s | Exec 5: [ ]s -> Média: [ ]s
 Consulta 1B: Exec 1: [ ]s | Exec 2: [ ]s | Exec 3: [ ]s | Exec 4: [ ]s | Exec 5: [ ]s -> Média: [ ]s
