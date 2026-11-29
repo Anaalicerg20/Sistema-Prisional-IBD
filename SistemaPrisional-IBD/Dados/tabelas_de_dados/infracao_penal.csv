@@ -1,0 +1,53 @@
+id_infracao,descricao,diploma,artigo,paragrafo,inciso,alinea,natureza,pena_min_meses,pena_max_meses,hediondo,vigencia_inicio,vigencia_fim
+1,Homicídio simples,Código Penal (DL 2.848/1940),121,caput,\N,\N,Crimes contra a pessoa,72,240,0,1942-01-01,\N
+2,Homicídio culposo,Código Penal (DL 2.848/1940),121,§ 3º,\N,\N,Crimes contra a pessoa,12,36,0,1942-01-01,\N
+3,Homicídio qualificado,Código Penal (DL 2.848/1940),121,§ 2º,\N,\N,Crimes contra a pessoa,144,360,1,1942-01-01,\N
+4,Aborto,Código Penal (DL 2.848/1940),124 a 127,\N,\N,\N,Crimes contra a pessoa,12,120,0,1942-01-01,\N
+5,Lesão corporal,Código Penal (DL 2.848/1940),129,"caput, §§ 1º, 2º, 3º e 6º",\N,\N,Crimes contra a pessoa,3,144,0,1942-01-01,\N
+6,Violência doméstica,Código Penal (DL 2.848/1940),129,§ 9º,\N,\N,Crimes contra a pessoa,24,60,0,1942-01-01,\N
+7,Sequestro e cárcere privado,Código Penal (DL 2.848/1940),148,\N,\N,\N,Crimes contra a pessoa,12,96,0,1942-01-01,\N
+8,Outros crimes contra a pessoa,Código Penal (DL 2.848/1940),122 a 154-A,\N,\N,\N,Crimes contra a pessoa,1,96,0,1942-01-01,\N
+9,Furto simples,Código Penal (DL 2.848/1940),155,caput,\N,\N,Crimes contra o patrimônio,12,48,0,1942-01-01,\N
+10,Furto qualificado,Código Penal (DL 2.848/1940),155,§§ 4º e 5º,\N,\N,Crimes contra o patrimônio,24,96,0,1942-01-01,\N
+11,Roubo simples,Código Penal (DL 2.848/1940),157,caput,\N,\N,Crimes contra o patrimônio,48,120,0,1942-01-01,\N
+12,Roubo qualificado,Código Penal (DL 2.848/1940),157,§ 2º,\N,\N,Crimes contra o patrimônio,64,180,0,1942-01-01,\N
+13,Latrocínio,Código Penal (DL 2.848/1940),157,§ 3º,\N,\N,Crimes contra o patrimônio,240,360,1,1942-01-01,\N
+14,Extorsão,Código Penal (DL 2.848/1940),158,\N,\N,\N,Crimes contra o patrimônio,48,120,0,1942-01-01,\N
+15,Extorsão mediante sequestro,Código Penal (DL 2.848/1940),159,\N,\N,\N,Crimes contra o patrimônio,96,360,1,1942-01-01,\N
+16,Apropriação indébita,Código Penal (DL 2.848/1940),168,\N,\N,\N,Crimes contra o patrimônio,12,48,0,1942-01-01,\N
+17,Apropriação indébita previdenciária,Código Penal (DL 2.848/1940),168-A,\N,\N,\N,Crimes contra o patrimônio,24,60,0,1942-01-01,\N
+18,Estelionato,Código Penal (DL 2.848/1940),171,\N,\N,\N,Crimes contra o patrimônio,12,60,0,1942-01-01,\N
+19,Receptação,Código Penal (DL 2.848/1940),180,caput,\N,\N,Crimes contra o patrimônio,12,48,0,1942-01-01,\N
+20,Receptação qualificada,Código Penal (DL 2.848/1940),180,§ 1º,\N,\N,Crimes contra o patrimônio,36,96,0,1942-01-01,\N
+21,Outros crimes contra o patrimônio,Código Penal (DL 2.848/1940),156 a 179,\N,\N,\N,Crimes contra o patrimônio,1,60,0,1942-01-01,\N
+22,Estupro,Código Penal (DL 2.848/1940),213,\N,\N,\N,Crimes contra a dignidade sexual,72,360,1,1942-01-01,\N
+23,Atentado violento ao pudor,Código Penal (DL 2.848/1940),214,\N,\N,\N,Crimes contra a dignidade sexual,72,120,1,1942-01-01,2009-08-10
+24,Estupro de vulnerável,Código Penal (DL 2.848/1940),217-A,\N,\N,\N,Crimes contra a dignidade sexual,96,360,1,1942-01-01,\N
+25,Corrupção de menores,Código Penal (DL 2.848/1940),218,\N,\N,\N,Crimes contra a dignidade sexual,24,60,0,1942-01-01,\N
+26,Tráfico internacional de pessoa para fim de exploração sexual,Código Penal (DL 2.848/1940),231,\N,\N,\N,Crimes contra a dignidade sexual,36,96,0,1942-01-01,2016-11-21
+27,Tráfico interno de pessoa para fim de exploração sexual,Código Penal (DL 2.848/1940),231-A,\N,\N,\N,Crimes contra a dignidade sexual,24,72,0,1942-01-01,2016-11-21
+28,Outros crimes contra a dignidade sexual,Código Penal (DL 2.848/1940),"215, 216-A, 218-A, 218-B, 227 a 230",\N,\N,\N,Crimes contra a dignidade sexual,12,120,0,1942-01-01,\N
+29,Quadrilha ou bando,Código Penal (DL 2.848/1940),288,\N,\N,\N,Crimes contra a paz pública,12,36,0,1942-01-01,\N
+30,Moeda falsa,Código Penal (DL 2.848/1940),289,\N,\N,\N,Crimes contra a fé pública,36,144,0,1942-01-01,\N
+31,"Falsificação de papéis, selos, sinal e documentos públicos",Código Penal (DL 2.848/1940),293 a 297,\N,\N,\N,Crimes contra a fé pública,24,96,0,1942-01-01,\N
+32,Falsidade ideológica,Código Penal (DL 2.848/1940),299,\N,\N,\N,Crimes contra a fé pública,12,60,0,1942-01-01,\N
+33,Uso de documento falso,Código Penal (DL 2.848/1940),304,\N,\N,\N,Crimes contra a fé pública,24,72,0,1942-01-01,\N
+34,Peculato,Código Penal (DL 2.848/1940),312 e 313,\N,\N,\N,Crimes contra a Administração Pública,12,144,0,1942-01-01,\N
+35,Concussão e excesso de exação,Código Penal (DL 2.848/1940),316,\N,\N,\N,Crimes contra a Administração Pública,24,144,0,1942-01-01,\N
+36,Corrupção passiva,Código Penal (DL 2.848/1940),317,\N,\N,\N,Crimes contra a Administração Pública,24,144,0,1942-01-01,\N
+37,Corrupção ativa,Código Penal (DL 2.848/1940),333,\N,\N,\N,Crimes praticados por particular contra a Administração Pública,24,144,0,1942-01-01,\N
+38,Contrabando ou descaminho,Código Penal (DL 2.848/1940),334 e 334-A,\N,\N,\N,Crimes praticados por particular contra a Administração Pública,12,60,0,1942-01-01,\N
+39,Tráfico de drogas,Lei 11.343/2006,33,caput,\N,\N,Drogas (Lei 6.368/76 e Lei 11.343/06),60,180,1,2006-10-08,\N
+40,Associação para o tráfico,Lei 11.343/2006,35,\N,\N,\N,Drogas (Lei 6.368/76 e Lei 11.343/06),36,120,0,2006-10-08,\N
+41,Tráfico internacional de drogas,Lei 11.343/2006,33 c/c 40,\N,I,\N,Drogas (Lei 6.368/76 e Lei 11.343/06),70,300,1,2006-10-08,\N
+42,Porte ilegal de arma de fogo de uso permitido,Lei 10.826/2003,14,\N,\N,\N,"Estatuto do Desarmamento (Lei 10.826, de 22/12/2003)",24,48,0,2003-12-23,\N
+43,Disparo de arma de fogo,Lei 10.826/2003,15,\N,\N,\N,"Estatuto do Desarmamento (Lei 10.826, de 22/12/2003)",24,48,0,2003-12-23,\N
+44,Posse ou porte ilegal de arma de fogo de uso restrito,Lei 10.826/2003,16,\N,\N,\N,"Estatuto do Desarmamento (Lei 10.826, de 22/12/2003)",36,72,0,2003-12-23,\N
+45,Comércio ilegal de arma de fogo,Lei 10.826/2003,17,\N,\N,\N,"Estatuto do Desarmamento (Lei 10.826, de 22/12/2003)",72,144,1,2003-12-23,\N
+46,Tráfico internacional de arma de fogo,Lei 10.826/2003,18,\N,\N,\N,"Estatuto do Desarmamento (Lei 10.826, de 22/12/2003)",96,192,1,2003-12-23,\N
+47,Homicídio culposo na condução de veículo automotor,Lei 9.503/1997,302,\N,\N,\N,"Crimes de Trânsito (Lei 9.503, de 23/09/1997)",24,48,0,1998-01-22,\N
+48,Outros crimes de legislação específica,Legislação específica,303 a 312,\N,\N,\N,Legislação específica - outros,6,60,0,\N,\N
+49,Crimes do Estatuto da Criança e do Adolescente,Lei 8.069/1990,228 a 244-B,\N,\N,\N,Legislação específica - outros,6,96,0,1990-10-14,\N
+50,Genocídio,Lei 2.889/1956,1º,\N,\N,\N,Legislação específica - outros,144,360,1,1956-10-01,\N
+51,Tortura,Lei 9.455/1997,1º,\N,\N,\N,Legislação específica - outros,24,192,1,1997-04-08,\N
+52,Crimes contra o meio ambiente,Lei 9.605/1998,29 a 69-A,\N,\N,\N,Legislação específica - outros,1,60,0,1998-02-13,\N
